@@ -1,25 +1,25 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.3.1/brawl-draft-overlay-v2.3.1.apk",
-  "notes": "Nova versão v2.3.1 disponível",
-  "apkSize": 93906264,
-  "apkSha256": "1ef0d404c079b176b0c307695cf78fa8dd44b100f721af587133a85153e6c24b",
+  "versionCode": 15,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.4.0/brawl-draft-overlay-v2.4.0.apk",
+  "notes": "Nova versão v2.4.0 disponível",
+  "apkSize": 94711368,
+  "apkSha256": "04f44ac279d9745c2fed7bc3120deca087e68ce0fe5ace0e8d903a578a159690",
   "patches": [
     {
-      "fromSha256": "bf53b51f71174f37fba93a329519de9b67b820cd30208593f311186122c4a9dd",
-      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.3.1/brawl-draft-overlay-v2.2.1-to-brawl-draft-overlay-v2.3.1.patch",
-      "size": 1638856
-    },
-    {
       "fromSha256": "d267d5030bb2554402e38ae922a23458d9f756b881b88a339b7751e8ff0d6c00",
-      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.3.1/brawl-draft-overlay-v2.2.2-to-brawl-draft-overlay-v2.3.1.patch",
-      "size": 1371007
+      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.4.0/brawl-draft-overlay-v2.2.2-to-brawl-draft-overlay-v2.4.0.patch",
+      "size": 3423695
     },
     {
       "fromSha256": "94a7e44adb406af3a46199f07baac216163eb7f26ba610871d9679d7f1a5d0de",
-      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.3.1/brawl-draft-overlay-v2.3.0-to-brawl-draft-overlay-v2.3.1.patch",
-      "size": 1048510
+      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.4.0/brawl-draft-overlay-v2.3.0-to-brawl-draft-overlay-v2.4.0.patch",
+      "size": 3360646
+    },
+    {
+      "fromSha256": "1ef0d404c079b176b0c307695cf78fa8dd44b100f721af587133a85153e6c24b",
+      "url": "https://github.com/isaquewho/brawl-draft-meta/releases/download/v2.4.0/brawl-draft-overlay-v2.3.1-to-brawl-draft-overlay-v2.4.0.patch",
+      "size": 3298643
     }
   ]
 }
